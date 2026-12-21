@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "subject": {
+    "key": "unit9",
+    "label_en": "Development Admin in TN (Unit 9)",
+    "label_ta": "தமிழகத்தில் வளர்ச்சி நிர்வாகம் (அலகு 9)"
+  },
+  "topic": {
+    "key": "e-governance-district-admin",
+    "label_en": "District Admin & e-Governance",
+    "label_ta": "மாவட்ட நிர்வாகமும் மின்-ஆளுமையும்"
+  },
+  "version": 1,
+  "questions": [
+    {
+      "id": "unit9-e-governance-district-admin-0001",
+      "type": "mcq",
+      "format": "statements",
+      "subtopic": "scheme-acronyms",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "exam": "group4",
+          "year": 2025
+        }
+      ],
+      "question": "பின்வருவனவற்றுள் தவறான இணைப்பு எது?",
+      "question_lines": [
+        "(1) TSC – முழு உடல் நலம் காக்கும் நடவடிக்கை",
+        "(2) NIC – தேசிய தகவல் மையம்",
+        "(3) MIS – மேலாண்மைத் தகவல் முறை",
+        "(4) IMIS – ஒருங்கிணைந்த மேலாண்மை உள்கட்டமைப்பு முறை"
+      ],
+      "options": [
+        "(1), (2), (3) மற்றும் (4)",
+        "(1), (2) மற்றும் (3)",
+        "(1), (2) மற்றும் (4)",
+        "(4) மட்டும்"
+      ],
+      "answer": {
+        "mode": "all"
+      },
+      "explanation": "**விடை: அனைத்தும் சரி (TNPSC மதிப்பெண் வழங்கப்பட்டது)**\n\n- **காரணம்:** NIC என்பதன் விரிவாக்கம் National Informatics Centre ஆகும். MIS என்பது Management Information System; TSC என்பது Total Sanitation Campaign ஆகும். மேலாண்மைத் தகவல் அமைப்பு நிர்வாக முடிவுகளுக்குத் தேவையான தரவுகளை ஒருங்கிணைக்கிறது. NICஇல் வரும் Informatics என்பதையும் பொதுவான Information என்ற சொல்லையும் மாற்றிப் பயன்படுத்தக்கூடாது; நிறுவனத்தின் பெயர் தனித்த பொருளுடையது.\n- (1) TSC – முழு உடல் நலம் காக்கும் நடவடிக்கை ✓\n- (2) NIC – தேசிய தகவல் மையம் ✗\n- (3) MIS – மேலாண்மைத் தகவல் முறை ✓\n- (4) IMIS – ஒருங்கிணைந்த மேலாண்மை உள்கட்டமைப்பு முறை ✗\n- **மதிப்பீடு:** இவ்வினாவில் எந்தத் தெரிவைக் குறித்திருந்தாலும் மதிப்பெண் உண்டு. எல்லாத் தெரிவுகளும் பொருளளவில் சரி என்று கருத வேண்டாம்.\n- ⚠️ **ட்விஸ்ட்:** NIC என்பதில் Informatics வர வேண்டும். IMIS என்பதில் Integrated Management Information System வர வேண்டும். இரண்டையும் மட்டும் குறிக்கும் தெரிவு இல்லை."
+    }
+  ]
+}

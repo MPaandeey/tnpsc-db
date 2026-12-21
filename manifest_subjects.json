@@ -1,0 +1,561 @@
+{
+  "subjects": [
+    {
+      "key": "tamil",
+      "label_en": "General Tamil",
+      "label_ta": "பொதுத் தமிழ்",
+      "topics": [
+        {
+          "key": "grammar",
+          "label_en": "Grammar",
+          "label_ta": "இலக்கணம்",
+          "file": "tamil/grammar.json",
+          "version": 1,
+          "count": 25
+        },
+        {
+          "key": "vocabulary",
+          "label_en": "Vocabulary",
+          "label_ta": "சொல்லகராதி",
+          "file": "tamil/vocabulary.json",
+          "version": 1,
+          "count": 17
+        },
+        {
+          "key": "writing-skills",
+          "label_en": "Writing Skills",
+          "label_ta": "எழுதும் திறன்",
+          "file": "tamil/writing-skills.json",
+          "version": 1,
+          "count": 14
+        },
+        {
+          "key": "technical-terms",
+          "label_en": "Technical Terms",
+          "label_ta": "கலைச் சொற்கள்",
+          "file": "tamil/technical-terms.json",
+          "version": 1,
+          "count": 10
+        },
+        {
+          "key": "reading-comprehension",
+          "label_en": "Reading Comprehension",
+          "label_ta": "வாசித்தல் – புரிந்து கொள்ளும் திறன்",
+          "file": "tamil/reading-comprehension.json",
+          "version": 1,
+          "count": 14
+        },
+        {
+          "key": "simple-translation",
+          "label_en": "Simple Translation",
+          "label_ta": "எளிய மொழிபெயர்ப்பு",
+          "file": "tamil/simple-translation.json",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "key": "literature-scholars",
+          "label_en": "Literature & Tamil Scholars",
+          "label_ta": "இலக்கியம், தமிழ் அறிஞர்களும் தமிழ்த்தொண்டும்",
+          "file": "tamil/literature-scholars.json",
+          "version": 1,
+          "count": 11
+        },
+        {
+          "key": "thirukkural",
+          "label_en": "Thirukkural",
+          "label_ta": "திருக்குறள்",
+          "file": "tamil/thirukkural.json",
+          "version": 1,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "key": "maths",
+      "label_en": "Aptitude & Mental Ability",
+      "label_ta": "திறனறிவும் மனக்கணக்கு நுண்ணறிவும்",
+      "topics": [
+        {
+          "key": "simplification",
+          "label_en": "Simplification",
+          "label_ta": "சுருக்குதல்",
+          "file": "maths/simplification.json",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "key": "percentage",
+          "label_en": "Percentage",
+          "label_ta": "விழுக்காடு",
+          "file": "maths/percentage.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "hcf-lcm",
+          "label_en": "HCF & LCM",
+          "label_ta": "மீ.பொ.கா மற்றும் மீ.சி.ம",
+          "file": "maths/hcf-lcm.json",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "key": "ratio-proportion",
+          "label_en": "Ratio & Proportion",
+          "label_ta": "விகிதம் மற்றும் விகிதாச்சாரம்",
+          "file": "maths/ratio-proportion.json",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "key": "simple-compound-interest",
+          "label_en": "Simple & Compound Interest",
+          "label_ta": "தனிவட்டி மற்றும் கூட்டுவட்டி",
+          "file": "maths/simple-compound-interest.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "area-volume",
+          "label_en": "Area & Volume",
+          "label_ta": "பரப்பளவு மற்றும் கொள்ளளவு",
+          "file": "maths/area-volume.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "time-and-work",
+          "label_en": "Time & Work",
+          "label_ta": "காலமும் வேலையும்",
+          "file": "maths/time-and-work.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "logical-reasoning",
+          "label_en": "Logical Reasoning",
+          "label_ta": "தருக்கக் காரணவியல்",
+          "file": "maths/logical-reasoning.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "puzzles",
+          "label_en": "Puzzles",
+          "label_ta": "புதிர்கள்",
+          "file": "maths/puzzles.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "dice",
+          "label_en": "Dice",
+          "label_ta": "பகடை",
+          "file": "maths/dice.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "alpha-numeric-reasoning",
+          "label_en": "Alpha-Numeric Reasoning",
+          "label_ta": "எண் எழுத்துக் காரணவியல்",
+          "file": "maths/alpha-numeric-reasoning.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "number-series",
+          "label_en": "Number Series",
+          "label_ta": "எண் வரிசை",
+          "file": "maths/number-series.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "coding-decoding",
+          "label_en": "Coding & Decoding",
+          "label_ta": "குறியீட்டு மொழி",
+          "file": "maths/coding-decoding.json",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "polity",
+      "label_en": "Indian Polity",
+      "label_ta": "இந்திய ஆட்சியியல்",
+      "topics": [
+        {
+          "key": "constitution-salient-features",
+          "label_en": "Constitution & Salient Features",
+          "label_ta": "இந்திய அரசியலமைப்பும் சிறப்பியல்புகளும்",
+          "file": "polity/constitution-salient-features.json",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "key": "fundamental-rights-duties-dpsp",
+          "label_en": "Fundamental Rights, Duties & DPSP",
+          "label_ta": "அடிப்படை உரிமைகள், கடமைகள் & வழிகாட்டு நெறிமுறைகள்",
+          "file": "polity/fundamental-rights-duties-dpsp.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "union-executive-legislature",
+          "label_en": "Union Executive & Legislature",
+          "label_ta": "மத்திய நிர்வாகம் மற்றும் சட்டமன்றம்",
+          "file": "polity/union-executive-legislature.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "local-governments-panchayati-raj",
+          "label_en": "Local Governments & Panchayat Raj",
+          "label_ta": "உள்ளாட்சி அமைப்புகள் – பஞ்சாயத்து ராஜ்",
+          "file": "polity/local-governments-panchayati-raj.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "federalism-elections-judiciary",
+          "label_en": "Federalism, Elections & Judiciary",
+          "label_ta": "கூட்டாட்சி, தேர்தல்கள் & நீதித்துறை",
+          "file": "polity/federalism-elections-judiciary.json",
+          "version": 1,
+          "count": 4
+        },
+        {
+          "key": "anti-corruption-rti-human-rights",
+          "label_en": "Anti-Corruption, RTI & Human Rights",
+          "label_ta": "ஊழல் தடுப்பு, தகவல் அறியும் உரிமை & மனித உரிமைகள்",
+          "file": "polity/anti-corruption-rti-human-rights.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "women-empowerment-consumer",
+          "label_en": "Women Empowerment & Consumer Protection",
+          "label_ta": "மகளிர் அதிகாரமளித்தல் & நுகர்வோர் பாதுகாப்பு",
+          "file": "polity/women-empowerment-consumer.json",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "label_en": "History & Culture",
+      "label_ta": "வரலாறும் பண்பாடும்",
+      "topics": [
+        {
+          "key": "indus-valley-civilization",
+          "label_en": "Indus Valley Civilization",
+          "label_ta": "சிந்து சமவெளி நாகரிகம்",
+          "file": "history/indus-valley-civilization.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "south-indian-history",
+          "label_en": "South Indian History",
+          "label_ta": "தென்னிந்திய வரலாறு",
+          "file": "history/south-indian-history.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "indian-culture-heritage",
+          "label_en": "Indian Culture & Heritage",
+          "label_ta": "இந்தியப் பண்பாடும் மரபும்",
+          "file": "history/indian-culture-heritage.json",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "science",
+      "label_en": "General Science",
+      "label_ta": "பொது அறிவியல்",
+      "topics": [
+        {
+          "key": "universe-scientific-laws",
+          "label_en": "Universe & Scientific Laws",
+          "label_ta": "பேரண்ட இயல்பும் பொது அறிவியல் விதிகளும்",
+          "file": "science/universe-scientific-laws.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "elements-compounds-acids-salts",
+          "label_en": "Elements, Compounds, Acids & Salts",
+          "label_ta": "தனிமங்கள், சேர்மங்கள், அமிலங்கள், காரங்கள் & உப்புகள்",
+          "file": "science/elements-compounds-acids-salts.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "biology-classification-genetics",
+          "label_en": "Biology, Classification & Genetics",
+          "label_ta": "உயிரியல், வகைப்பாட்டியல் & மரபியல்",
+          "file": "science/biology-classification-genetics.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "human-physiology-health",
+          "label_en": "Human Physiology, Health & Diseases",
+          "label_ta": "மனித உடலியல், உடல்நலம் & நோய்கள்",
+          "file": "science/human-physiology-health.json",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "inm",
+      "label_en": "Indian National Movement",
+      "label_ta": "இந்திய தேசிய இயக்கம்",
+      "topics": [
+        {
+          "key": "national-renaissance-early-uprisings",
+          "label_en": "National Renaissance & Early Uprisings",
+          "label_ta": "தேசிய மறுமலர்ச்சியும் தொடக்ககால எழுச்சிகளும்",
+          "file": "inm/national-renaissance-early-uprisings.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "indian-national-congress",
+          "label_en": "Indian National Congress",
+          "label_ta": "இந்திய தேசிய காங்கிரஸ்",
+          "file": "inm/indian-national-congress.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "leaders-national-movement",
+          "label_en": "Leaders of National Movement",
+          "label_ta": "தேசிய இயக்கத் தலைவர்கள்",
+          "file": "inm/leaders-national-movement.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "gandhian-era-movements",
+          "label_en": "Gandhian Era Movements",
+          "label_ta": "காந்தியக் காலப் போராட்டங்கள்",
+          "file": "inm/gandhian-era-movements.json",
+          "version": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "geography",
+      "label_en": "Geography of India",
+      "label_ta": "இந்தியப் புவியியல்",
+      "topics": [
+        {
+          "key": "agriculture-transport-communication",
+          "label_en": "Agriculture, Transport & Communication",
+          "label_ta": "வேளாண்மை, போக்குவரத்து & தகவல் தொடர்பு",
+          "file": "geography/agriculture-transport-communication.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "social-geography-population",
+          "label_en": "Social Geography & Population",
+          "label_ta": "சமூகப் புவியியலும் மக்கள் தொகையும்",
+          "file": "geography/social-geography-population.json",
+          "version": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "economics",
+      "label_en": "Indian Economy",
+      "label_ta": "இந்தியப் பொருளாதாரம்",
+      "topics": [
+        {
+          "key": "five-year-plans-niti-aayog",
+          "label_en": "Five-Year Plans & NITI Aayog",
+          "label_ta": "ஐந்தாண்டுத் திட்டங்களும் நிதி ஆயோக்கும்",
+          "file": "economics/five-year-plans-niti-aayog.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "rbi-fiscal-monetary-policy",
+          "label_en": "RBI, Fiscal & Monetary Policy",
+          "label_ta": "ரிசர்வ் வங்கி, நிதிக் கொள்கை & பணவியல் கொள்கை",
+          "file": "economics/rbi-fiscal-monetary-policy.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "finance-commission-gst",
+          "label_en": "Finance Commission & GST",
+          "label_ta": "நிதிக் குழு, வருவாய் & சரக்கு மற்றும் சேவை வரி (GST)",
+          "file": "economics/finance-commission-gst.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "agriculture-industry-pds",
+          "label_en": "Agriculture, Industry & PDS",
+          "label_ta": "வேளாண்மை, தொழில் & பொது விநியோகத் திட்டம்",
+          "file": "economics/agriculture-industry-pds.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "social-welfare-hrd",
+          "label_en": "Social Welfare & Human Resource Dev.",
+          "label_ta": "சமூக நலத்திட்டங்களும் மனிதவள மேம்பாடும்",
+          "file": "economics/social-welfare-hrd.json",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "unit8",
+      "label_en": "TN Heritage & Culture (Unit 8)",
+      "label_ta": "தமிழக வரலாறு, பண்பாடு & மரபு (அலகு 8)",
+      "topics": [
+        {
+          "key": "tamil-society-archaeology",
+          "label_en": "Tamil Society & Archaeology",
+          "label_ta": "தமிழ்ச் சமுதாய வரலாறும் அகழ்வாராய்ச்சிகளும்",
+          "file": "unit8/tamil-society-archaeology.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "sangam-contemporary-literature",
+          "label_en": "Sangam to Contemporary Literature",
+          "label_ta": "சங்க காலம் முதல் இக்காலம் வரையிலான தமிழ் இலக்கியம்",
+          "file": "unit8/sangam-contemporary-literature.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "thirukkural-secular-philosophy",
+          "label_en": "Thirukkural – Secular Philosophy",
+          "label_ta": "திருக்குறள் – மதச்சார்பற்ற இலக்கியமும் வாழ்வியல் விழுமியங்களும்",
+          "file": "unit8/thirukkural-secular-philosophy.json",
+          "version": 1,
+          "count": 6
+        },
+        {
+          "key": "tn-role-freedom-struggle",
+          "label_en": "Role of TN in Freedom Struggle",
+          "label_ta": "விடுதலைப் போராட்டத்தில் தமிழ்நாட்டின் பங்கு",
+          "file": "unit8/tn-role-freedom-struggle.json",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "key": "socio-political-movements-justice-party",
+          "label_en": "Justice Party & Socio-Political Movements",
+          "label_ta": "நீதிக்கட்சியும் சமூக-அரசியல் இயக்கங்களும்",
+          "file": "unit8/socio-political-movements-justice-party.json",
+          "version": 1,
+          "count": 5
+        },
+        {
+          "key": "self-respect-dravidian-movements",
+          "label_en": "Self-Respect & Dravidian Movements",
+          "label_ta": "சுயமரியாதை மற்றும் திராவிட இயக்கங்கள்",
+          "file": "unit8/self-respect-dravidian-movements.json",
+          "version": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "unit9",
+      "label_en": "Development Admin in TN (Unit 9)",
+      "label_ta": "தமிழகத்தில் வளர்ச்சி நிர்வாகம் (அலகு 9)",
+      "topics": [
+        {
+          "key": "welfare-schemes-reservation",
+          "label_en": "Welfare Schemes & Reservation Policy",
+          "label_ta": "அரசியல் கட்சிகள், நலத்திட்டங்கள் & இடஒதுக்கீடு கொள்கை",
+          "file": "unit9/welfare-schemes-reservation.json",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "key": "education-health-systems-tn",
+          "label_en": "Education & Health Systems in TN",
+          "label_ta": "தமிழகத்தின் கல்வி மற்றும் சுகாதார அமைப்புகள்",
+          "file": "unit9/education-health-systems-tn.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "tn-geography-industrial-growth",
+          "label_en": "TN Geography & Industrial Growth",
+          "label_ta": "தமிழகப் புவியியலும் தொழில் வளர்ச்சியும்",
+          "file": "unit9/tn-geography-industrial-growth.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "e-governance-district-admin",
+          "label_en": "District Admin & e-Governance",
+          "label_ta": "மாவட்ட நிர்வாகமும் மின்-ஆளுமையும்",
+          "file": "unit9/e-governance-district-admin.json",
+          "version": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "current_affairs",
+      "label_en": "Current Events",
+      "label_ta": "நடப்பு நிகழ்வுகள்",
+      "topics": [
+        {
+          "key": "history-latest-events-polity",
+          "label_en": "History, Latest Events & Polity",
+          "label_ta": "வரலாறு, அண்மை நிகழ்வுகள் & ஆட்சியியல்",
+          "file": "current_affairs/history-latest-events-polity.json",
+          "version": 1,
+          "count": 3
+        },
+        {
+          "key": "economy-current-events",
+          "label_en": "Economy Current Events",
+          "label_ta": "பொருளாதார நடப்பு நிகழ்வுகள்",
+          "file": "current_affairs/economy-current-events.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "science-tech-latest-inventions",
+          "label_en": "Science & Tech Inventions",
+          "label_ta": "அறிவியல் & தொழில்நுட்பக் கண்டுபிடிப்புகள்",
+          "file": "current_affairs/science-tech-latest-inventions.json",
+          "version": 1,
+          "count": 2
+        },
+        {
+          "key": "awards-sports-books-schemes",
+          "label_en": "Awards, Sports, Books & Schemes",
+          "label_ta": "விருதுகள், விளையாட்டு, நூல்கள் & அரசுத் திட்டங்கள்",
+          "file": "current_affairs/awards-sports-books-schemes.json",
+          "version": 1,
+          "count": 2
+        }
+      ]
+    }
+  ]
+}
