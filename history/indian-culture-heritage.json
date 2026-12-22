@@ -1,0 +1,15 @@
+{
+    "schema_version": 3,
+    "version": 1,
+    "subject": {
+        "key": "history",
+        "label_en": "History & Culture",
+        "label_ta": "வரலாறும் பண்பாடும்"
+    },
+    "topic": {
+        "key": "indian-culture-heritage",
+        "label_en": "Indian Culture & Heritage",
+        "label_ta": "இந்தியப் பண்பாடும் மரபும்"
+    },
+    "questions": []
+}

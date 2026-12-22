@@ -1,0 +1,15 @@
+{
+    "schema_version": 3,
+    "version": 1,
+    "subject": {
+        "key": "economics",
+        "label_en": "Indian Economy",
+        "label_ta": "இந்தியப் பொருளாதாரம்"
+    },
+    "topic": {
+        "key": "social-welfare-hrd",
+        "label_en": "Social Welfare & Human Resource Dev.",
+        "label_ta": "சமூக நலத்திட்டங்களும் மனிதவள மேம்பாடும்"
+    },
+    "questions": []
+}
