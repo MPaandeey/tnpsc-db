@@ -182,6 +182,14 @@
           "file": "maths/coding-decoding.json",
           "version": 1,
           "count": 1
+        },
+        {
+          "key": "number-system",
+          "label_en": "Number System",
+          "label_ta": "எண் முறை",
+          "file": "maths/number-system.json",
+          "version": 1,
+          "count": 1
         }
       ]
     },
@@ -190,6 +198,14 @@
       "label_en": "Indian Polity",
       "label_ta": "இந்திய ஆட்சியியல்",
       "topics": [
+        {
+          "key": "preamble-citizenship",
+          "label_en": "Preamble & Citizenship",
+          "label_ta": "முகப்புரையும் குடியுரிமையும்",
+          "file": "polity/preamble-citizenship.json",
+          "version": 1,
+          "count": 1
+        },
         {
           "key": "constitution-salient-features",
           "label_en": "Constitution & Salient Features",
@@ -386,6 +402,22 @@
       "label_ta": "இந்தியப் பொருளாதாரம்",
       "topics": [
         {
+          "key": "nature-indian-economy",
+          "label_en": "Nature of Indian Economy",
+          "label_ta": "இந்தியப் பொருளாதாரத்தின் இயல்பு",
+          "file": "economics/nature-indian-economy.json",
+          "version": 1,
+          "count": 1
+        },
+        {
+          "key": "employment-land-reforms",
+          "label_en": "Employment & Land Reforms",
+          "label_ta": "வேலைவாய்ப்பு உருவாக்கமும் நிலச் சீர்திருத்தங்களும்",
+          "file": "economics/employment-land-reforms.json",
+          "version": 1,
+          "count": 3
+        },
+        {
           "key": "five-year-plans-niti-aayog",
           "label_en": "Five-Year Plans & NITI Aayog",
           "label_ta": "ஐந்தாண்டுத் திட்டங்களும் நிதி ஆயோக்கும்",
@@ -487,6 +519,14 @@
       "label_en": "Development Admin in TN (Unit 9)",
       "label_ta": "தமிழகத்தில் வளர்ச்சி நிர்வாகம் (அலகு 9)",
       "topics": [
+        {
+          "key": "social-justice-harmony",
+          "label_en": "Social Justice & Harmony",
+          "label_ta": "சமூக நீதியும் சமூக நல்லிணக்கமும்",
+          "file": "unit9/social-justice-harmony.json",
+          "version": 1,
+          "count": 2
+        },
         {
           "key": "welfare-schemes-reservation",
           "label_en": "Welfare Schemes & Reservation Policy",
